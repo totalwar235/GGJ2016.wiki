@@ -8,3 +8,4 @@ GGJ 2016 planning board, I will post small problems and how to fix them here. pe
 * [[allow for better scaling on window|CC-006]]
 * [[mobile CSS option|CC-007]]
 * [[repair the options for no animation and no sound|CC-008]]
+* [[Let the skeleton die|CC-009]]
