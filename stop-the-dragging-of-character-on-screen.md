@@ -4,6 +4,6 @@ The answer should be in a CSS modification.
 
 
 ***
-*Completed: 
-*Time: 
-*Programmer(link your page): 
+* Completed: 
+* Time: 
+* Programmer(link your page): 
